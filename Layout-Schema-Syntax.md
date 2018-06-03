@@ -1,0 +1,1 @@
+You can customize the look of the plugin for your keyboard.
