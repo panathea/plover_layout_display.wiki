@@ -218,7 +218,7 @@ Traditional Ward Stone Ireland layouts.
 }
 ```
 
-## Nyquist
+## Ortholinear
 
 ![Screenshot of a Nyquist-based English layout](https://i.imgur.com/13W14qS.png)
 
