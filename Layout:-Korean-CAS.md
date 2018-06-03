@@ -1,6 +1,6 @@
 # Korean CAS
 
-Korean CAS layouts.
+[Korean CAS](https://github.com/nsmarkop/plover_korean) layouts.
 
 ## Colorful CAS
 
