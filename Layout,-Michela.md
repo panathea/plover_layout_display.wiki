@@ -6,4 +6,4 @@
 
 ![Screenshot of a basic Michela layout](https://i.imgur.com/DBQOeDU.png)
 
-[michela-basic.json](../files/michela-basic.json)
+[michela-basic.json](files/michela-basic.json)
