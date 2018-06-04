@@ -1,0 +1,337 @@
+{
+    "name": "Nyquist - Korean",
+    "font": "NanumGothicCoding",
+    "background_color": "#F0F0F0",
+    "margin": 5.0,
+    "key_width": 30.0,
+    "key_height": 30.0,
+    "keys": [
+        {
+            "name": "1-",
+            "label": "1",
+            "x": 0.0,
+            "y": 0.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#50514F"
+        },
+        {
+            "name": "2-",
+            "label": "2",
+            "x": 1.0,
+            "y": 0.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#F25F5C"
+        },
+        {
+            "name": "3-",
+            "label": "3",
+            "x": 2.0,
+            "y": 0.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#FFE066"
+        },
+        {
+            "name": "4-",
+            "label": "4",
+            "x": 3.0,
+            "y": 0.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#247BA0"
+        },
+        {
+            "name": "5-",
+            "label": "5",
+            "x": 4.0,
+            "y": 0.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#247BA0"
+        },
+        {
+            "name": "-6",
+            "label": "6",
+            "x": 8.0,
+            "y": 0.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#247BA0"
+        },
+        {
+            "name": "-7",
+            "label": "7",
+            "x": 9.0,
+            "y": 0.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#247BA0"
+        },
+        {
+            "name": "-8",
+            "label": "8",
+            "x": 10.0,
+            "y": 0.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#FFE066"
+        },
+        {
+            "name": "-9",
+            "label": "9",
+            "x": 11.0,
+            "y": 0.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#F25F5C"
+        },
+        {
+            "name": "-0",
+            "label": "0",
+            "x": 12.0,
+            "y": 0.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#50514F"
+        },
+
+        {
+            "name": "ㅎ-",
+            "label": "ㅎ",
+            "x": 0.0,
+            "y": 1.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#50514F"
+        },
+        {
+            "name": "ㅁ-",
+            "label": "ㅁ",
+            "x": 1.0,
+            "y": 1.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#F25F5C"
+        },
+        {
+            "name": "ㄱ-",
+            "label": "ㄱ",
+            "x": 2.0,
+            "y": 1.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#FFE066"
+        },
+        {
+            "name": "ㅈ-",
+            "label": "ㅈ",
+            "x": 3.0,
+            "y": 1.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#247BA0"
+        },
+        {
+            "name": "ㄴ-",
+            "label": "ㄴ",
+            "x": 4.0,
+            "y": 1.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#247BA0"
+        },
+        {
+            "name": "-ㅎ",
+            "label": "ㅎ",
+            "x": 8.0,
+            "y": 1.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#247BA0"
+        },
+        {
+            "name": "-ㅇ",
+            "label": "ㅇ",
+            "x": 9.0,
+            "y": 1.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#247BA0"
+        },
+        {
+            "name": "-ㄹ",
+            "label": "ㄹ",
+            "x": 10.0,
+            "y": 1.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#FFE066"
+        },
+        {
+            "name": "-ㄱ",
+            "label": "ㄱ",
+            "x": 11.0,
+            "y": 1.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#F25F5C"
+        },
+        {
+            "name": "-ㄷ",
+            "label": "ㄷ",
+            "x": 12.0,
+            "y": 1.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#50514F"
+        },
+
+        {
+            "name": "ㄷ-",
+            "label": "ㄷ",
+            "x": 0.0,
+            "y": 2.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#50514F"
+        },
+        {
+            "name": "ㅇ-",
+            "label": "ㅇ",
+            "x": 1.0,
+            "y": 2.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#F25F5C"
+        },
+        {
+            "name": "ㅅ-",
+            "label": "ㅅ",
+            "x": 2.0,
+            "y": 2.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#FFE066"
+        },
+        {
+            "name": "ㅂ-",
+            "label": "ㅂ",
+            "x": 3.0,
+            "y": 2.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#247BA0"
+        },
+        {
+            "name": "ㄹ-",
+            "label": "ㄹ",
+            "x": 4.0,
+            "y": 2.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#247BA0"
+        },
+        {
+            "name": "-ㅂ",
+            "label": "ㅂ",
+            "x": 8.0,
+            "y": 2.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#247BA0"
+        },
+        {
+            "name": "-ㄴ",
+            "label": "ㄴ",
+            "x": 9.0,
+            "y": 2.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#247BA0"
+        },
+        {
+            "name": "-ㅅ",
+            "label": "ㅅ",
+            "x": 10.0,
+            "y": 2.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#FFE066"
+        },
+        {
+            "name": "-ㅈ",
+            "label": "ㅈ",
+            "x": 11.0,
+            "y": 2.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#F25F5C"
+        },
+        {
+            "name": "-ㅁ",
+            "label": "ㅁ",
+            "x": 12.0,
+            "y": 2.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#50514F"
+        },
+
+        {
+            "name": "ㅗ-",
+            "label": "ㅗ",
+            "x": 3.0,
+            "y": 4.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#70C1B3"
+        },
+        {
+            "name": "ㅏ-",
+            "label": "ㅏ",
+            "x": 4.0,
+            "y": 4.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#70C1B3"
+        },
+        {
+            "name": "ㅜ-",
+            "label": "ㅜ",
+            "x": 5.0,
+            "y": 4.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#70C1B3"
+        },
+        {
+            "name": "-*",
+            "label": "*",
+            "x": 7.0,
+            "y": 4.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#70C1B3"
+        },
+        {
+            "name": "-ㅓ",
+            "label": "ㅓ",
+            "x": 8.0,
+            "y": 4.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#70C1B3"
+        },
+        {
+            "name": "-ㅣ",
+            "label": "ㅣ",
+            "x": 9.0,
+            "y": 4.0,
+            "width": 1.0,
+            "height": 1.0,
+            "color_pressed": "#70C1B3"
+        }
+    ] 
+}
