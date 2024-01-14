@@ -1818,3 +1818,55 @@ Traditional Ward Stone Ireland layouts.
 
 </p>
 </details>
+
+## Uni
+
+![Screenshot of the Uni layout](https://github.com/morinted/plover_layout_display/assets/16232127/f2e90408-3f91-4751-8121-2a5e71b76007)
+
+<details>
+<summary>english-uni.json</summary>
+<p>
+
+```json
+{
+  "name": "Uni - English",
+  "background_color": "#F0F0F0",
+  "margin": 5.0,
+  "key_width": 30.0,
+  "key_height": 30.0,
+  "keys": [
+    { "name": "S-", "label": "S", "x": 0.0, "y": 1.0, "width": 1.0, "height": 1.0, "color_pressed": "#FFCC88" },
+    { "name": "T-", "label": "T", "x": 1.0, "y": 1.0, "width": 1.0, "height": 1.0, "color_pressed": "#FFCC88" },
+    { "name": "P-", "label": "P", "x": 2.0, "y": 1.0, "width": 1.0, "height": 1.0, "color_pressed": "#FFCC88" },
+    { "name": "H-", "label": "H", "x": 3.0, "y": 1.0, "width": 1.0, "height": 1.0, "color_pressed": "#FFCC88" },
+    { "name": "*", "label": "*", "x": 4.0, "y": 1.0, "width": 1.0, "height": 1.0, "color_pressed": "#FFCC88" },
+    { "name": "*", "label": "*", "x": 6.0, "y": 1.0, "width": 1.0, "height": 1.0, "color_pressed": "#FFCC88" },
+    { "name": "-F", "label": "F", "x": 7.0, "y": 1.0, "width": 1.0, "height": 1.0, "color_pressed": "#FFCC88" },
+    { "name": "-P", "label": "P", "x": 8.0, "y": 1.0, "width": 1.0, "height": 1.0, "color_pressed": "#FFCC88" },
+    { "name": "-L", "label": "L", "x": 9.0, "y": 1.0, "width": 1.0, "height": 1.0, "color_pressed": "#FFCC88" },
+    { "name": "-T", "label": "T", "x": 10.0, "y": 1.0, "width": 1.0, "height": 1.0, "color_pressed": "#FFCC88" },
+    { "name": "-D", "label": "D", "x": 11.0, "y": 1.0, "width": 1.0, "height": 1.0, "color_pressed": "#FFCC88" },
+
+    { "name": "S-", "label": "S", "x": 0.0, "y": 2.0, "width": 1.0, "height": 1.0, "color_pressed": "#FFCC88" },
+    { "name": "K-", "label": "K", "x": 1.0, "y": 2.0, "width": 1.0, "height": 1.0, "color_pressed": "#FFCC88" },
+    { "name": "W-", "label": "W", "x": 2.0, "y": 2.0, "width": 1.0, "height": 1.0, "color_pressed": "#FFCC88" },
+    { "name": "R-", "label": "R", "x": 3.0, "y": 2.0, "width": 1.0, "height": 1.0, "color_pressed": "#FFCC88" },
+    { "name": "*", "label": "*", "x": 4.0, "y": 2.0, "width": 1.0, "height": 1.0, "color_pressed": "#FFCC88" },
+    { "name": "*", "label": "*", "x": 6.0, "y": 2.0, "width": 1.0, "height": 1.0, "color_pressed": "#FFCC88" },
+    { "name": "-R", "label": "R", "x": 7.0, "y": 2.0, "width": 1.0, "height": 1.0, "color_pressed": "#FFCC88" },
+    { "name": "-B", "label": "B", "x": 8.0, "y": 2.0, "width": 1.0, "height": 1.0, "color_pressed": "#FFCC88" },
+    { "name": "-G", "label": "G", "x": 9.0, "y": 2.0, "width": 1.0, "height": 1.0, "color_pressed": "#FFCC88" },
+    { "name": "-S", "label": "S", "x": 10.0, "y": 2.0, "width": 1.0, "height": 1.0, "color_pressed": "#FFCC88" },
+    { "name": "-Z", "label": "Z", "x": 11.0, "y": 2.0, "width": 1.0, "height": 1.0, "color_pressed": "#FFCC88" },
+
+    { "name": "#", "label": "#", "x": 2.0, "y": 4.0, "width": 1.0, "height": 1.0, "color_pressed": "#FFCC88" },
+    { "name": "A-", "label": "A", "x": 3.0, "y": 4.0, "width": 1.0, "height": 1.0, "color_pressed": "#FFCC88" },
+    { "name": "O-", "label": "O", "x": 4.0, "y": 4.0, "width": 1.0, "height": 1.0, "color_pressed": "#FFCC88" },
+    { "name": "-E", "label": "E", "x": 6.0, "y": 4.0, "width": 1.0, "height": 1.0, "color_pressed": "#FFCC88" },
+    { "name": "-U", "label": "U", "x": 7.0, "y": 4.0, "width": 1.0, "height": 1.0, "color_pressed": "#FFCC88" },
+    { "name": "#", "label": "#", "x": 8.0, "y": 4.0, "width": 1.0, "height": 1.0, "color_pressed": "#FFCC88" }
+  ]
+}
+```
+
+</p>
